@@ -1,0 +1,9 @@
+{
+  "name":"cadence-optional-sync",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "engines":{"node":">=22"},
+  "scripts":{"dev":"wrangler dev","deploy":"wrangler deploy","new-key":"node new-key.mjs"},
+  "devDependencies":{"wrangler":"4.92.0"}
+}
